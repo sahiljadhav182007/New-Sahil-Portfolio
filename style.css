@@ -239,56 +239,55 @@ h2 {
    CONTACT SECTION
 ========================= */
 
-.contact {
-    padding: 80px 0;
-    background: #fff;
+.container {
+  padding: 80px 20px;
+  text-align: center;
+  border: 1px solid #eeeeee;
 }
 
-.contact > .container > p {
-    color: #666;
-    margin-bottom: 30px;
+.container h2 {
+  font-size: 32px;
+  color: #2456C4;
+  margin-bottom: 12px;
+}
+
+.container > p {
+  color: #555;
+  margin-bottom: 30px;
 }
 
 .contact-form {
-    max-width: 650px;
-    display: flex;
-    flex-direction: column;
+  max-width: 500px;
+  margin: 0 auto;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
 }
 
 .contact-form label {
-    font-size: 15px;
-    font-weight: 600;
-    margin-bottom: 8px;
+  font-weight: 500;
+  margin-top: 16px;
+  margin-bottom: 6px;
 }
 
 .contact-form input,
 .contact-form textarea {
-    width: 100%;
-    padding: 13px 15px;
-    border: 1px solid #ddd;
-    border-radius: 5px;
-    font-family: inherit;
-    font-size: 14px;
-    margin-bottom: 20px;
-    outline: none;
+  padding: 12px 14px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 15px;
 }
 
-.contact-form input:focus,
-.contact-form textarea:focus {
-    border-color: #007bff;
+.container-form input:focus,
+.container-form textarea:focus {
+  outline: none;
+  border-color: #2456C4;
 }
 
-.contact-form textarea {
-    resize: vertical;
-}
-
-.contact-form button {
-    align-self: flex-start;
-}
-
-.form-status {
-    margin-top: 12px;
-    font-size: 14px;
+.contact-form .btn {
+  margin-top: 24px;
+  align-self: flex-start;
 }
 
 /* =========================
